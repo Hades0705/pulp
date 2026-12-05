@@ -232,7 +232,8 @@ fpga/pulp/tcl/generated/
 From the repository root directory:
 
 ```bash
-make -C fpga/pulp all BOARD=zcu104
+cd fpga
+make zcu104
 ```
 
 The common PULP FPGA build flow performs:
@@ -250,12 +251,14 @@ The expected bitstream output is:
 
 ```text
 fpga/pulp/pulp-zcu104.runs/impl_1/xilinx_pulp.bit
+fpga/pulp_zcu104.bit
 ```
 
 The corresponding binary configuration file is:
 
 ```text
 fpga/pulp/pulp-zcu104.runs/impl_1/xilinx_pulp.bin
+fpga/pulp_zcu104.bin
 ```
 
 Implementation reports are generated under:
