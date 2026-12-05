@@ -1,0 +1,56 @@
+
+# Vivado generated project directories
+**/.Xil/
+**/reports/
+**/*.cache/
+**/*.hw/
+**/*.ip_user_files/
+**/*.runs/
+**/*.sim/
+**/*.srcs/
+**/*.gen/
+
+# Vivado project and intermediate files
+*.xpr
+*.edf
+*.dcp
+*.jou
+*.log
+*.str
+*.pb
+
+# Generated simulation files
+*.wdb
+*.vcd
+*.fst
+*_stub.v
+
+# Generated FPGA configuration files
+*.bit
+*.bin
+*.ltx
+*.mcs
+*.prm
+
+# Compiled software artifacts
+*.o
+*.elf
+*.map
+
+# Debug and profiling artifacts
+.cxl.*
+gmon.out
+openocd.log
+
+# Generated constraints
+**/xdc/constraints.xdc
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# Local IDE configuration
+.vscode/
+.idea/
